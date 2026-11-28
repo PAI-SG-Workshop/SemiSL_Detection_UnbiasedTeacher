@@ -1,3 +1,10 @@
+<!-- PAI-SG-LINKS:BEGIN -->
+## Project Links
+
+- [Project Portal](https://statera-workshop.github.io/#repo-semisl_detection_unbiasedteacher)
+- [Statera Workshop Portal](https://statera-workshop.github.io/)
+<!-- PAI-SG-LINKS:END -->
+
 # SemiSL_Detection_UnbiasedTeacher
 
 **Semi-supervised CenterNet (Unbiased-Teacher style) on FashionLetters36 - PAI-SG SemiSL**
