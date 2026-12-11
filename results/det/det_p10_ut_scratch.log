@@ -1,4 +1,4 @@
-2026-11-10 16:43:47  start det_p10_ut_scratch: ratio p10 (root /home/minsoogo/SSL_Wave2/roots/p10/datasets/FashionLetters36), labeled samples 4100 (410 images), unlabeled images 3686, test 1024, init scratch, epochs 30, updates 15390 (burn-in 4617), tau 0.5, lam 1.0, ema 0.9996, device cuda
+2026-11-10 16:43:47  start det_p10_ut_scratch: ratio p10 (root ~/SSL_Wave2/roots/p10/datasets/FashionLetters36), labeled samples 4100 (410 images), unlabeled images 3686, test 1024, init scratch, epochs 30, updates 15390 (burn-in 4617), tau 0.5, lam 1.0, ema 0.9996, device cuda
 2026-11-10 16:45:32  epoch 1/30 update 513/15390 sup 17.8645 unsup 0.0000 pseudo/img 0.00 (1.7 min)
 2026-11-10 16:47:18  epoch 2/30 update 1026/15390 sup 2.8100 unsup 0.0000 pseudo/img 0.00 (3.5 min)
 2026-11-10 16:49:05  epoch 3/30 update 1539/15390 sup 2.4583 unsup 0.0000 pseudo/img 0.00 (5.3 min)

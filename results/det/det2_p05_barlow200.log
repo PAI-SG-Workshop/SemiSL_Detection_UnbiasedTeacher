@@ -1,4 +1,4 @@
-2026-11-11 20:50:18  start det2_p05_barlow200: ratio p05 (root /home/minsoogo/SSL_Wave2/roots/p05/datasets/FashionLetters36), labeled samples 4100 (205 images), unlabeled images 3891, test 1024, init /home/minsoogo/SSL_Wave1b/runs/ssl_barlow/backbone_e200.pth, epochs 30, updates 15390 (burn-in 4617), tau 0.3, tau_lo 0.1, lam 1.0, ema 0.999, device cuda
+2026-11-11 20:50:18  start det2_p05_barlow200: ratio p05 (root ~/SSL_Wave2/roots/p05/datasets/FashionLetters36), labeled samples 4100 (205 images), unlabeled images 3891, test 1024, init ~/SSL_Wave1b/runs/ssl_barlow/backbone_e200.pth, epochs 30, updates 15390 (burn-in 4617), tau 0.3, tau_lo 0.1, lam 1.0, ema 0.999, device cuda
 2026-11-11 20:52:03  epoch 1/30 update 513/15390 sup 17.4144 unsup 0.0000 pseudo/img 0.00 pseudo precision 0.000 recall 0.000 (1.8 min)
 2026-11-11 20:53:49  epoch 2/30 update 1026/15390 sup 2.7498 unsup 0.0000 pseudo/img 0.00 pseudo precision 0.000 recall 0.000 (3.5 min)
 2026-11-11 20:55:34  epoch 3/30 update 1539/15390 sup 2.4346 unsup 0.0000 pseudo/img 0.00 pseudo precision 0.000 recall 0.000 (5.3 min)

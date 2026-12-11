@@ -1,4 +1,4 @@
-2026-11-14 19:46:34  start det2_p05_scratch_e90: ratio p05 (root /home/minsoogo/SSL_Wave2/roots/p05/datasets/FashionLetters36), labeled samples 4100 (205 images), unlabeled images 3891, test 1024, init scratch, epochs 90, updates 46170 (burn-in 27702), tau 0.3, tau_lo 0.1, lam 1.0, ema 0.999, device cuda
+2026-11-14 19:46:34  start det2_p05_scratch_e90: ratio p05 (root ~/SSL_Wave2/roots/p05/datasets/FashionLetters36), labeled samples 4100 (205 images), unlabeled images 3891, test 1024, init scratch, epochs 90, updates 46170 (burn-in 27702), tau 0.3, tau_lo 0.1, lam 1.0, ema 0.999, device cuda
 2026-11-14 19:48:19  epoch 1/90 update 513/46170 sup 17.4346 unsup 0.0000 pseudo/img 0.00 pseudo precision 0.000 recall 0.000 (1.7 min)
 2026-11-14 19:50:04  epoch 2/90 update 1026/46170 sup 2.8229 unsup 0.0000 pseudo/img 0.00 pseudo precision 0.000 recall 0.000 (3.5 min)
 2026-11-14 19:51:49  epoch 3/90 update 1539/46170 sup 2.4442 unsup 0.0000 pseudo/img 0.00 pseudo precision 0.000 recall 0.000 (5.2 min)

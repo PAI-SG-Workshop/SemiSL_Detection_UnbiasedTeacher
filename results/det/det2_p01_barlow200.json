@@ -1,7 +1,7 @@
 {
  "tag": "det2_p01_barlow200",
  "ratio": "p01",
- "init": "/home/minsoogo/SSL_Wave1b/runs/ssl_barlow/backbone_e200.pth",
+ "init": "~/SSL_Wave1b/runs/ssl_barlow/backbone_e200.pth",
  "epochs": 30,
  "updates": 15390,
  "burnin_updates": 4617,

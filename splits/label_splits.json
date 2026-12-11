@@ -1,5 +1,5 @@
 {
- "source": "/home/minsoogo/Physical_AI/datasets/FashionLetters36",
+ "source": "~/Physical_AI/datasets/FashionLetters36",
  "seed": 777,
  "target_samples_per_epoch": 4096,
  "p01": {
